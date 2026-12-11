@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paid in Stays</title>
+<meta name="description" content="Paid in Stays — turn hospitality partnerships into a repeatable system.">
+<style>
+  :root {
+    --forest: #2f3e2f;
+    --sage: #8a9b7e;
+    --rose: #c98a86;
+    --sand: #e8dcc8;
+    --cream: #faf6ee;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--cream);
+    color: var(--forest);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+  }
+  .wrap {
+    max-width: 640px;
+    text-align: center;
+  }
+  h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.25rem, 5vw, 3.25rem);
+    margin: 0 0 0.75rem;
+    letter-spacing: -0.01em;
+  }
+  p.lede {
+    font-size: 1.125rem;
+    color: #55614f;
+    margin: 0 0 2rem;
+    line-height: 1.6;
+  }
+  .badge {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    border: 1px solid var(--sage);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--forest);
+    margin-bottom: 1.5rem;
+  }
+  .cta {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.85rem 2rem;
+    background: var(--forest);
+    color: var(--cream);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+  }
+  .cta:hover { opacity: 0.85; }
+  footer {
+    margin-top: 3rem;
+    font-size: 0.85rem;
+    color: #8a9680;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Coming Soon</span>
+    <h1>Paid in Stays</h1>
+    <p class="lede">
+      The system for turning photography and content into hospitality
+      partnerships, without chasing hotels and Airbnbs one cold email
+      at a time.
+    </p>
+    <a class="cta" href="mailto:hello@paidinstays.com">Get notified at launch</a>
+    <footer>&copy; <span id="year"></span> DodoBumBum LLC. All rights reserved.</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
