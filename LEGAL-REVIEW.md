@@ -6,15 +6,16 @@ Every item that needs review is tagged in the page. The tags are hidden on the l
 
 ## Before relying on these pages
 
-- [ ] **Business details:** DodoBumBum LLC's state of organization and a postal address (privacy, terms). CAN-SPAM requires a physical postal address in every marketing email; a PO box or registered mailbox works.
-- [ ] **Governing law:** fill in `[STATE]` in terms section 9; decide on venue or arbitration.
+- [x] **Business details:** California LLC; postal address 1075 N Tustin St #4762, Orange, CA 92863 added. Put this address in the footer of every marketing email (CAN-SPAM).
+- [ ] **Governing law:** California is filled in; decide on venue or arbitration (terms section 9).
 - [ ] **Email provider:** name the service that will send waitlist emails (privacy section 3).
 - [ ] **Sales tax / VAT:** whether you must collect US sales tax or EU/UK VAT on a $49 digital product where you sell.
 - [ ] **Refund window:** confirm the 14-day money-back guarantee (terms section 5).
 - [ ] **EU/UK withdrawal:** the BlueVine checkout may not capture express consent to immediate delivery; you may need the model withdrawal form.
-- [ ] **Playbook delivery:** match terms section 2 to how the playbook is actually delivered.
+- [ ] **Playbook delivery:** terms say a download link is emailed within 24 hours; update if that changes.
 - [ ] **Liability cap and disclaimers** (terms section 8).
 - [ ] **Retention:** confirm the 7-year purchase-record period with an accountant.
+- [ ] **California:** the CCPA only applies above its thresholds (roughly $26 million+ in annual revenue, adjusted yearly), but CalOPPA requires a posted privacy policy for any site collecting personal info from Californians, which this covers.
 - [ ] **US state laws:** which ones apply at your size (most have revenue or volume thresholds).
 - [ ] **GDPR:** each provider's transfer mechanism (DPF or SCCs), and whether you need an EU/UK representative under GDPR Art. 27.
 - [ ] **Cookies:** if analytics or pixels are added later, update the privacy policy and add a consent banner for EU/UK visitors.
