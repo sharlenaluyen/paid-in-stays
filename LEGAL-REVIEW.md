@@ -8,7 +8,7 @@ Every item that needs review is tagged in the page. The tags are hidden on the l
 
 - [x] **Business details:** California LLC; postal address 1075 N Tustin St #4762, Orange, CA 92863 added. Put this address in the footer of every marketing email (CAN-SPAM).
 - [ ] **Governing law:** California is filled in; decide on venue or arbitration (terms section 9).
-- [ ] **Email provider:** name the service that will send waitlist emails (privacy section 3).
+- [x] **Email provider:** Kit, named in privacy section 3. Kit adds the unsubscribe link and postal address to emails; set the address in Kit's settings.
 - [ ] **Sales tax / VAT:** whether you must collect US sales tax or EU/UK VAT on a $49 digital product where you sell.
 - [ ] **Refund window:** confirm the 14-day money-back guarantee (terms section 5).
 - [ ] **EU/UK withdrawal:** the BlueVine checkout may not capture express consent to immediate delivery; you may need the model withdrawal form.
