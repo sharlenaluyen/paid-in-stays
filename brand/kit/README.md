@@ -51,6 +51,8 @@ All free Google Fonts, so no paid tools needed. Install them from fonts.google.c
 
 **Slide sizes (1080px canvas):** hook 110 to 150px, inner headline about 92px, body 40px, kicker 30px, handle 30 to 34px. **Line height:** 0.95 for display and 1.35 to 1.5 for body. Track display type slightly tight (-2%).
 
+**Line endings:** the last line of any text block must fill at least about 75% of the line. No short trailing lines or single hanging words. Reword or adjust the width to fix a runt; don't squeeze letter spacing. On the web, use `text-wrap: balance` for headings, buttons and short blocks and `text-wrap: pretty` for paragraphs.
+
 **In Instagram's own editor** (reels text) you can't use these fonts. Use **"Strong"** or **"Modern"** for hooks and **"Classic"** for captions, with a sand or jungle background box. **(guess:** Instagram renames these styles often.)
 
 **In Canva / CapCut:** all four fonts are available free in Canva's font list. Save the six hex codes as a brand palette.

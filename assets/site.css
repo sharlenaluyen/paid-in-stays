@@ -199,3 +199,12 @@ footer a:hover { text-decoration: underline; }
   .ledger table { font-size: 0.82rem; }
   .kicker { font-size: 0.72rem; }
 }
+
+/* Brand rule: the last line of any text block fills at least ~75% of the line. No short trailing lines or single hanging words. */
+h1, h2, h3, .kicker, .btn, .lede, .section-head p, .card p, .waitlist p, .price-sub, .fine, figcaption, .cta-note, .example-label { text-wrap: balance; }
+p, li, td { text-wrap: pretty; }
+/* Balance every block of up to ~6 lines so the last line is close to full; longer blocks fall back to "pretty" (no single-word last lines). */
+p, li, td, .module-list p { text-wrap: balance; }
+@supports not (text-wrap: balance) { p, li, td { text-wrap: pretty; } }
+body { text-wrap: pretty; }
+@media (max-width: 520px) { .math { font-size: 1rem; gap: 0.4rem 0.6rem; } .math .total { font-size: 1.15em; } .math .hand { flex-basis: 100%; } }
