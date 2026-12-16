@@ -1,0 +1,14 @@
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/BricolageGrotesque-Variable.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:"Inter";src:url(../fonts/Inter-Variable.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Caveat";src:url(../fonts/Caveat-Variable.woff2) format("woff2");font-weight:400 700}
+@font-face{font-family:"DM Mono";src:url(../fonts/DMMono-Medium.woff2) format("woff2");font-weight:500}
+:root{--jungle:#1f3b2d;--jungle-deep:#13261c;--sand:#fbf3e4;--sand-200:#f3e6cc;--coral:#ff6b4a;--mango:#ffb938;--lagoon:#0d6e65;--palm:#bfd8b8;--muted:#4e5d54}
+*{box-sizing:border-box}body{margin:0}
+.f{position:relative;overflow:hidden;font-family:Inter,sans-serif}
+.disp{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.02em;line-height:.95;margin:0}
+.kick{font-family:"DM Mono";font-weight:500;text-transform:uppercase;letter-spacing:.08em}
+.hand{font-family:Caveat;font-weight:700}
+.hl{background:var(--mango);color:var(--jungle-deep);padding:0 .12em;border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hlc{background:var(--coral);color:var(--jungle-deep);padding:0 .12em;border-radius:.12em}
+.handle{font-family:"Bricolage Grotesque";font-weight:700;font-size:34px;display:flex;align-items:center;gap:14px}
+.sun{position:absolute;border-radius:50%}

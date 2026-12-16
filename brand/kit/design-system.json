@@ -1,0 +1,142 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-16T01:15:49Z"
+ },
+ "title": "Paid in Stays brand kit",
+ "namespace": "PaidInStays",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Templates"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "m",
+   "order": [
+    "pis-mark.svg",
+    "pis-mark-sand.svg",
+    "pis-mark-coral.svg",
+    "pis-lockup-jungle.svg",
+    "pis-lockup-sand.svg",
+    "pis-stacked-jungle.svg",
+    "pis-wordmark-jungle.svg",
+    "pis-wordmark-sand.svg"
+   ],
+   "files": {
+    "pis-mark.svg": {
+     "name": "pis-mark.svg",
+     "blob": "fc3261afc915375f2227dc3568d08d2a",
+     "size": 8255,
+     "type": "image/svg+xml"
+    },
+    "pis-mark-sand.svg": {
+     "name": "pis-mark-sand.svg",
+     "blob": "a600e12fcbba813fd4b53354a846340c",
+     "size": 8277,
+     "type": "image/svg+xml"
+    },
+    "pis-mark-coral.svg": {
+     "name": "pis-mark-coral.svg",
+     "blob": "32c488a2200b928e1930881c60e3c86c",
+     "size": 8279,
+     "type": "image/svg+xml"
+    },
+    "pis-lockup-jungle.svg": {
+     "name": "pis-lockup-jungle.svg",
+     "blob": "45662773f14c13418c29033acfcd7782",
+     "size": 22557,
+     "type": "image/svg+xml"
+    },
+    "pis-lockup-sand.svg": {
+     "name": "pis-lockup-sand.svg",
+     "blob": "c19c9753bb2ac9079cf3c3b26b5a8e0f",
+     "size": 22593,
+     "type": "image/svg+xml"
+    },
+    "pis-stacked-jungle.svg": {
+     "name": "pis-stacked-jungle.svg",
+     "blob": "364d2f5649d9c482e7d9aac9fb2d530a",
+     "size": 21686,
+     "type": "image/svg+xml"
+    },
+    "pis-wordmark-jungle.svg": {
+     "name": "pis-wordmark-jungle.svg",
+     "blob": "5dfae24b840d77053d3d0485ffa4c10e",
+     "size": 22251,
+     "type": "image/svg+xml"
+    },
+    "pis-wordmark-sand.svg": {
+     "name": "pis-wordmark-sand.svg",
+     "blob": "d62e28a4d7e6ebd0c0d1b15620b7c213",
+     "size": 22263,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Templates": {
+   "name": "Templates",
+   "tile": "l",
+   "order": [
+    "reel-cover.png",
+    "carousel-cover.png",
+    "carousel-inner.png",
+    "carousel-cta.png",
+    "text-on-screen.png",
+    "avatar.png"
+   ],
+   "files": {
+    "reel-cover.png": {
+     "name": "reel-cover.png",
+     "blob": "1e5dab06366e9f1c1cd6b16dd91796ea",
+     "size": 149759,
+     "type": "image/png"
+    },
+    "carousel-cover.png": {
+     "name": "carousel-cover.png",
+     "blob": "1a364efd55f1cf4e9e058012cf2b31eb",
+     "size": 122154,
+     "type": "image/png"
+    },
+    "carousel-inner.png": {
+     "name": "carousel-inner.png",
+     "blob": "7fab24f372bc67c350e2a080573dc0c8",
+     "size": 138199,
+     "type": "image/png"
+    },
+    "carousel-cta.png": {
+     "name": "carousel-cta.png",
+     "blob": "ff09b952f919b6aa6e7c26991369e56d",
+     "size": 149915,
+     "type": "image/png"
+    },
+    "text-on-screen.png": {
+     "name": "text-on-screen.png",
+     "blob": "bd0b048f2ea2a2771e0cbb519a9e8c19",
+     "size": 187373,
+     "type": "image/png"
+    },
+    "avatar.png": {
+     "name": "avatar.png",
+     "blob": "2a3445c44de713efa99bd23f2848a9c8",
+     "size": 70515,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "sections": []
+ },
+ "lastChange": {
+  "by": "me",
+  "at": "2026-12-16T01:15:49Z",
+  "via": "Claude",
+  "note": "First version of the brand kit"
+ }
+}

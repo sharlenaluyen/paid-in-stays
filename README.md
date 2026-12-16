@@ -22,7 +22,20 @@ The `CNAME` file in this repo tells GitHub Pages to serve this site at
 Without these DNS records, `paidinstays.com` will not resolve, even though
 the site is already live at `sharlenaluyen.github.io/paid-in-stays`.
 
+## What's in here
+
+| Path | What it is |
+|---|---|
+| `index.html` | Landing page: tracker waitlist + the $49 playbook |
+| `privacy.html`, `ai-policy.html`, `terms.html` | Legal pages (templates; see `LEGAL-REVIEW.md`) |
+| `assets/site.css` | Shared styles, built from the brand kit |
+| `brand/` | Brand kit: `brand/index.html` (served at /brand/), logos, fonts, Instagram templates, guidelines in `brand/kit/` |
+| `.nojekyll` | Tells GitHub Pages to serve files as-is |
+
 ## Editing the site
 
-The whole site is `index.html` — a single self-contained file. Edit it and
-push to `main` to publish.
+Edit the HTML files and push to `main` to publish. Colours and fonts live in
+`assets/site.css` as CSS variables that match the brand kit.
+
+The waitlist links go to the Tally form with `?source=site` so signups from the
+site can be told apart from Instagram ones.

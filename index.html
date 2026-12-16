@@ -3,316 +3,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paid in Stays — Get Your Travel Covered With Content</title>
-<meta name="description" content="Paid in Stays is a step-by-step playbook for pitching hotels and short-term rentals a content-for-stay trade, with real templates and scripts.">
-<style>
-  :root {
-    --forest: #2f3e2f;
-    --forest-dark: #202b20;
-    --sage: #8a9b7e;
-    --rose: #c98a86;
-    --sand: #e8dcc8;
-    --cream: #faf6ee;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    background: var(--cream);
-    color: var(--forest);
-    line-height: 1.6;
-  }
-  h1, h2, h3 {
-    font-family: 'Playfair Display', Georgia, serif;
-    letter-spacing: -0.01em;
-    margin: 0;
-  }
-  a { color: inherit; }
-  img { max-width: 100%; display: block; }
-  .wrap {
-    max-width: 880px;
-    margin: 0 auto;
-    padding: 0 1.5rem;
-  }
-
-  /* Nav */
-  nav.top {
-    padding: 1.25rem 0;
-  }
-  nav.top .wrap {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .brand {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 1.25rem;
-    font-weight: 700;
-  }
-  .nav-cta {
-    display: inline-block;
-    padding: 0.55rem 1.25rem;
-    background: var(--forest);
-    color: var(--cream);
-    text-decoration: none;
-    border-radius: 999px;
-    font-size: 0.9rem;
-    font-weight: 600;
-  }
-
-  /* Hero */
-  header.hero {
-    padding: 3rem 0 4rem;
-    text-align: center;
-  }
-  .eyebrow {
-    display: inline-block;
-    padding: 0.4rem 1rem;
-    border: 1px solid var(--sage);
-    border-radius: 999px;
-    font-size: 0.8rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--forest);
-    margin-bottom: 1.5rem;
-  }
-  header.hero h1 {
-    font-size: clamp(2.25rem, 6vw, 3.5rem);
-    line-height: 1.1;
-    margin-bottom: 1.25rem;
-  }
-  header.hero h1 em {
-    font-style: italic;
-    color: var(--rose);
-  }
-  header.hero p.lede {
-    font-size: 1.15rem;
-    color: #55614f;
-    max-width: 560px;
-    margin: 0 auto 2rem;
-  }
-  .cta-group {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.75rem;
-  }
-  .cta-primary {
-    display: inline-block;
-    padding: 1rem 2.5rem;
-    background: var(--forest);
-    color: var(--cream);
-    text-decoration: none;
-    border-radius: 10px;
-    font-weight: 700;
-    font-size: 1.05rem;
-    box-shadow: 0 8px 20px rgba(47, 62, 47, 0.2);
-    transition: transform 0.15s ease, opacity 0.15s ease;
-  }
-  .cta-primary:hover { opacity: 0.9; transform: translateY(-1px); }
-  .cta-sub {
-    font-size: 0.85rem;
-    color: #8a9680;
-  }
-
-  /* Section shared */
-  section {
-    padding: 3rem 0;
-  }
-  section.alt {
-    background: var(--sand);
-  }
-  .section-head {
-    text-align: center;
-    max-width: 560px;
-    margin: 0 auto 2.5rem;
-  }
-  .section-head h2 {
-    font-size: clamp(1.75rem, 4vw, 2.25rem);
-    margin-bottom: 0.75rem;
-  }
-  .section-head p {
-    color: #55614f;
-  }
-
-  /* Problem / stat row */
-  .stat-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-    text-align: center;
-  }
-  .stat {
-    background: #fff;
-    border: 1px solid var(--sand);
-    border-radius: 14px;
-    padding: 1.75rem 1rem;
-  }
-  .stat .num {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 2.25rem;
-    color: var(--rose);
-    display: block;
-  }
-  .stat .label {
-    font-size: 0.9rem;
-    color: #55614f;
-    margin-top: 0.4rem;
-  }
-
-  /* What's inside */
-  .module-list {
-    display: grid;
-    gap: 1rem;
-  }
-  .module {
-    display: flex;
-    gap: 1.1rem;
-    background: #fff;
-    border: 1px solid var(--sand);
-    border-radius: 14px;
-    padding: 1.25rem 1.5rem;
-    align-items: flex-start;
-  }
-  .module .n {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 1.5rem;
-    color: var(--sage);
-    flex-shrink: 0;
-    width: 2rem;
-  }
-  .module h3 {
-    font-size: 1.05rem;
-    margin-bottom: 0.35rem;
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-  }
-  .module p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: #55614f;
-  }
-
-  /* Who it's for */
-  .for-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-  }
-  .for-card {
-    background: #fff;
-    border-radius: 14px;
-    padding: 1.75rem;
-    border: 1px solid var(--sand);
-  }
-  .for-card h3 {
-    font-family: 'Inter', sans-serif;
-    font-size: 1rem;
-    font-weight: 700;
-    margin-bottom: 0.75rem;
-  }
-  .for-card ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    font-size: 0.92rem;
-    color: #55614f;
-  }
-  .for-card li { margin-bottom: 0.5rem; }
-
-  /* Pricing / final CTA */
-  .price-card {
-    background: var(--forest);
-    color: var(--cream);
-    border-radius: 20px;
-    padding: 3rem 2rem;
-    text-align: center;
-    max-width: 480px;
-    margin: 0 auto;
-  }
-  .price-card .price {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 3rem;
-    margin: 1rem 0 0.25rem;
-  }
-  .price-card .price-sub {
-    font-size: 0.9rem;
-    color: var(--sage);
-    margin-bottom: 1.75rem;
-  }
-  .price-card .cta-primary {
-    background: var(--cream);
-    color: var(--forest);
-    width: 100%;
-  }
-  .price-card .guarantee {
-    margin-top: 1.25rem;
-    font-size: 0.82rem;
-    color: #c7d0bf;
-  }
-
-  footer {
-    padding: 2.5rem 0;
-    text-align: center;
-    font-size: 0.85rem;
-    color: #8a9680;
-  }
-
-  /* Mobile */
-  @media (max-width: 640px) {
-    .stat-row { grid-template-columns: 1fr; }
-    .for-grid { grid-template-columns: 1fr; }
-    .module { flex-direction: column; gap: 0.5rem; }
-    .module .n { width: auto; }
-    nav.top .nav-cta { font-size: 0.8rem; padding: 0.5rem 1rem; }
-    header.hero { padding: 2rem 0 3rem; }
-    section { padding: 2.25rem 0; }
-  }
-</style>
+<title>Paid in Stays · Track every trade</title>
+<meta name="description" content="Paid in Stays turns your Gmail into one tidy spreadsheet of every barter deal, deliverable and dollar value. Join the waitlist, or grab the content-for-stay pitching playbook.">
+<meta property="og:title" content="Paid in Stays · Track every trade">
+<meta property="og:description" content="Your barter deals, deliverables and what they're worth, pulled from your inbox into one sheet.">
+<meta property="og:image" content="https://paidinstays.com/brand/instagram-templates/avatar.png">
+<meta name="theme-color" content="#1f3b2d">
+<link rel="icon" href="brand/logos/pis-mark.svg" type="image/svg+xml">
+<link rel="preload" href="brand/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
+<header class="hero">
+  <span class="sun-blob coral" aria-hidden="true"></span>
+  <span class="sun-blob mango" aria-hidden="true"></span>
 <nav class="top">
   <div class="wrap">
-    <span class="brand">Paid in Stays</span>
-    <a class="nav-cta" href="#pricing">Get the guide</a>
+    <a class="logo" href="./" aria-label="Paid in Stays home"><img src="brand/logos/pis-lockup-jungle.svg" alt="Paid in Stays"></a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#playbook">Playbook</a>
+      <a class="btn btn-primary" href="https://tally.so/r/Eq1qYq?source=site">Join the waitlist</a>
+    </div>
   </div>
 </nav>
 
-<header class="hero">
   <div class="wrap">
-    <span class="eyebrow">For photographers, creators, and freelancers</span>
-    <h1>Stop paying for travel.<br><em>Pitch for it instead.</em></h1>
-    <p class="lede">
-      Paid in Stays is the playbook for trading photography and content
-      for free hotel stays, Airbnbs, and excursions, built from real
-      pitches that actually got a yes.
-    </p>
-    <div class="cta-group">
-      <a class="cta-primary" href="#pricing">Get Paid in Stays</a>
-      <span class="cta-sub">Instant download. Works on any device.</span>
+    <div>
+      <span class="kicker">For creators who trade content for stays</span>
+      <h1>Your free stay isn't free. <span class="hl">Track every trade.</span></h1>
+      <p class="lede">
+        Paid in Stays turns your Gmail into one tidy sheet of every barter deal,
+        deliverable and dollar value. Hotels, gifted products, tours, meals: see
+        what you owe, what's due, and what each trade was really worth.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-coral" href="https://tally.so/r/Eq1qYq?source=site">Save my spot</a>
+        <a class="btn btn-ghost" href="#playbook">Get the $49 playbook</a>
+      </div>
+      <p class="cta-note">Free waitlist. Just your email. Early access when we launch.</p>
+    </div>
+
+    <div>
+      <div class="ledger" role="img" aria-label="Example spreadsheet of barter deals with deliverables, status and value">
+        <div class="ledger-head"><span class="dots"><i></i><i></i><i></i></span><span>my trades · 2026</span></div>
+        <table>
+          <thead><tr><th>Brand</th><th>Deliverables</th><th>Status</th><th class="num">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Jungle lodge, Tulum</td><td>1 reel, 3 stories</td><td><span class="chip">Done</span></td><td class="num">$1,140</td></tr>
+            <tr><td>Surf camp, Ericeira</td><td>10 photos</td><td><span class="chip due">Due Fri</span></td><td class="num">$320</td></tr>
+            <tr><td>Hotel, Lisbon</td><td>1 reel + "one more story"</td><td><span class="chip late">Scope creep</span></td><td class="num">$690</td></tr>
+            <tr><td>Gifted luggage</td><td>1 TikTok</td><td><span class="chip">Done</span></td><td class="num">$275</td></tr>
+          </tbody>
+        </table>
+        <div class="ledger-foot"><span>4 trades</span><span>Total value <b>$2,425</b></span></div>
+      </div>
+      <p class="example-label">Example data, for illustration.</p>
     </div>
   </div>
 </header>
 
-<section class="alt">
+<section class="dark" id="how">
   <div class="wrap">
     <div class="section-head">
-      <h2>Most pitches go nowhere</h2>
-      <p>Not because the idea is bad, because there is no system behind it.</p>
+      <span class="kicker">How it works</span>
+      <h2>From inbox chaos to <span class="hlc">one tidy sheet</span></h2>
+      <p>Barter deals live in a hundred email threads. Paid in Stays reads the ones that matter and lines them up for you.</p>
     </div>
-    <div class="stat-row">
-      <div class="stat">
-        <span class="num">1</span>
-        <span class="label">cold email most creators send, then give up</span>
+    <div class="grid-3">
+      <div class="card">
+        <span class="n">01 · Connect</span>
+        <h3>Link your Gmail</h3>
+        <p>Read-only access, so we can find your brand deal threads. We never send, delete or change your email.</p>
       </div>
-      <div class="stat">
-        <span class="num">0</span>
-        <span class="label">templates they're working from</span>
+      <div class="card">
+        <span class="n">02 · Sort</span>
+        <h3>We pull out the deal</h3>
+        <p>Who it's with, what you promised, when it's due, and what the stay or product is worth in dollars.</p>
       </div>
-      <div class="stat">
-        <span class="num">&infin;</span>
-        <span class="label">free stays left on the table</span>
+      <div class="card">
+        <span class="n">03 · Know</span>
+        <h3>See what you're owed</h3>
+        <p>One spreadsheet of every trade. Spot scope creep, chase late deliverables, and price your next pitch with real numbers.</p>
+      </div>
+    </div>
+    <div style="margin-top:3rem">
+      <span class="kicker">The math nobody does</span>
+      <div class="math" style="margin-top:0.6rem">
+        <span>$380/night</span><span class="eq">×</span><span>3 nights</span><span class="eq">=</span><span class="total">$1,140</span>
+        <span class="hand" style="color:var(--mango);font-family:var(--font-hand);font-size:1.6rem">for one reel and your weekend</span>
       </div>
     </div>
   </div>
@@ -320,91 +100,56 @@
 
 <section>
   <div class="wrap">
-    <div class="section-head">
-      <h2>What's inside</h2>
-      <p>Everything needed to go from idea to a signed content-for-stay trade.</p>
-    </div>
-    <div class="module-list">
-      <div class="module">
-        <span class="n">01</span>
-        <div>
-          <h3>The pitch deck template</h3>
-          <p>A hotel- and Airbnb-ready deck you customize in an afternoon, not a design template from scratch.</p>
-        </div>
-      </div>
-      <div class="module">
-        <span class="n">02</span>
-        <div>
-          <h3>Outreach scripts that get replies</h3>
-          <p>Cold email and DM scripts for hospitality brands, tourism boards, and tour companies, with subject lines included.</p>
-        </div>
-      </div>
-      <div class="module">
-        <span class="n">03</span>
-        <div>
-          <h3>The content-for-stay agreement</h3>
-          <p>A plain-language contract template that protects your time, your rights, and your usage terms.</p>
-        </div>
-      </div>
-      <div class="module">
-        <span class="n">04</span>
-        <div>
-          <h3>Pricing your trade</h3>
-          <p>How to value a stay against your actual deliverables, so you never trade a week of work for one free night.</p>
-        </div>
-      </div>
-      <div class="module">
-        <span class="n">05</span>
-        <div>
-          <h3>Case study walkthroughs</h3>
-          <p>Real partnerships broken down end to end, from first email to delivered gallery.</p>
-        </div>
-      </div>
+    <div class="waitlist">
+      <span class="sun-blob" aria-hidden="true"></span>
+      <h2>Be first in line</h2>
+      <p>Join the waitlist for early access to the Paid in Stays tracker. One email when it's ready, no spam.</p>
+      <a class="btn" href="https://tally.so/r/Eq1qYq?source=site">Save my spot</a>
+      <p class="fine">By joining, you agree to our <a href="privacy.html">Privacy Policy</a>. Unsubscribe anytime.</p>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section class="tint" id="playbook">
   <div class="wrap">
     <div class="section-head">
-      <h2>Is this for you?</h2>
+      <span class="kicker">Available now</span>
+      <h2>The Paid in Stays playbook</h2>
+      <p>Not ready to wait? The step-by-step guide to pitching hotels, rentals and tour companies a content-for-stay trade, built from real pitches that got a yes.</p>
     </div>
-    <div class="for-grid">
-      <div class="for-card">
-        <h3>This is for you if</h3>
-        <ul>
-          <li>You already shoot photo or video and want to get paid in travel</li>
-          <li>You're tired of guessing what to say in outreach</li>
-          <li>You want a repeatable system, not a one-off lucky pitch</li>
-        </ul>
+    <div class="playbook">
+      <ul class="module-list">
+        <li><span class="n">01</span><div><h3>The pitch deck template</h3><p>A hotel- and Airbnb-ready deck you customize in an afternoon.</p></div></li>
+        <li><span class="n">02</span><div><h3>Outreach scripts that get replies</h3><p>Cold email and DM scripts for hospitality brands, tourism boards and tour companies, subject lines included.</p></div></li>
+        <li><span class="n">03</span><div><h3>The content-for-stay agreement</h3><p>A plain-language contract template that protects your time, your rights and your usage terms.</p></div></li>
+        <li><span class="n">04</span><div><h3>Pricing your trade</h3><p>How to value a stay against your deliverables, so you never trade a week of work for one free night.</p></div></li>
+        <li><span class="n">05</span><div><h3>Case study walkthroughs</h3><p>Real partnerships broken down end to end, from first email to delivered gallery.</p></div></li>
+      </ul>
+      <div class="price-card">
+        <span class="kicker" style="color:var(--lagoon-light)">Digital guide</span>
+        <div class="price">$49</div>
+        <div class="price-sub">One-time payment. Instant access.</div>
+        <a class="btn btn-coral" href="https://pay.bluevine.com/p/e544e4ac9a104b1ab418f028a8d9b7e3/pay/">Buy the playbook</a>
+        <p class="fine">Secure checkout by BlueVine. See our <a href="terms.html">Terms of Sale</a> and <a href="terms.html#refunds">refund policy</a>.</p>
       </div>
-      <div class="for-card">
-        <h3>This isn't for you if</h3>
-        <ul>
-          <li>You want a passive income promise with no outreach involved</li>
-          <li>You're not willing to send the first email</li>
-          <li>You don't have any content samples to show yet</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="pricing">
-  <div class="wrap">
-    <div class="price-card">
-      <h2>Paid in Stays</h2>
-      <div class="price">$49</div>
-      <div class="price-sub">One-time payment. Instant access.</div>
-      <a class="cta-primary" href="https://pay.bluevine.com/p/e544e4ac9a104b1ab418f028a8d9b7e3/pay/">Buy Paid in Stays</a>
-      <div class="guarantee">Digital product delivered instantly after checkout.</div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    &copy; <span id="year"></span> DodoBumBum LLC. All rights reserved.
+    <div class="foot-brand">
+      <img src="brand/logos/pis-mark-sand.svg" alt="" aria-hidden="true">
+      <span>&copy; <span id="year">2026</span> DodoBumBum LLC</span>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="ai-policy.html">AI Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="terms.html#refunds">Refunds</a>
+      <a href="mailto:business@paidinstays.com">Contact</a>
+      <a href="brand/">Brand kit</a>
+    </nav>
   </div>
 </footer>
 

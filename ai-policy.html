@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Policy · Paid in Stays</title>
+<meta name="description" content="How Paid in Stays uses AI in its marketing and how the tracker will process your Gmail data.">
+<meta name="theme-color" content="#1f3b2d">
+<link rel="icon" href="brand/logos/pis-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script>if (location.search.indexOf('review') !== -1) document.documentElement.classList.add('review');</script>
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Paid in Stays home"><img src="brand/logos/pis-lockup-jungle.svg" alt="Paid in Stays"></a>
+    <div class="nav-links"><a class="btn btn-primary" href="https://tally.so/r/Eq1qYq?source=site">Join the waitlist</a></div>
+  </div>
+</nav>
+
+<main class="doc">
+  <div class="wrap narrow">
+    <span class="kicker">Legal</span>
+    <h1>AI Policy</h1>
+    <p class="updated">Effective December 16, 2026</p>
+
+    <div class="notice review-only"><strong>Template, not legal advice.</strong> Drafted as a starting point and not reviewed by a lawyer. Items tagged <span class="lawyer" style="display:inline-block">Lawyer check</span> need review.</div>
+
+    <p>We use AI tools to help run Paid in Stays, and the tracker we're building will use AI to read deal emails. This page explains where AI shows up, what it can and can't do with your information, and the promises we make. It works together with our <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <div class="callout"><strong>The short version.</strong> AI helps us make content, and a human approves everything we post. Once the tracker launches, AI will read only the deal emails you authorize, only to build your spreadsheet. Your emails are never used to train AI models.</div>
+
+    <h2>1. AI in our content and marketing</h2>
+    <p>Paid in Stays is a small business, and we use AI tools to help us work faster. That includes:</p>
+    <ul>
+      <li>Drafting and editing captions, website copy, emails and scripts.</li>
+      <li>Designing graphics, carousels and video covers, and editing videos.</li>
+      <li>AI-generated voiceover or text-to-speech in some videos.</li>
+      <li>Brainstorming ideas and planning our content calendar.</li>
+    </ul>
+    <p>Our commitments:</p>
+    <ul>
+      <li><strong>A human reviews and approves everything</strong> before it's published.</li>
+      <li><strong>No fake people or fake stories.</strong> We won't present an AI-generated person as a real customer or team member, and we won't invent testimonials, reviews, results or personal deal stories. Example figures (like the sample spreadsheet on our homepage) are labeled as examples.</li>
+      <li><strong>Labels where it matters.</strong> If we ever use an AI-generated presenter or realistic AI imagery of people, we'll label it as AI, including with Instagram's "AI info" label where it applies.</li>
+      <li><strong>Accuracy.</strong> AI can make mistakes. Our posts are general education, not legal, tax or financial advice. If you spot an error, tell us and we'll fix it.</li>
+    </ul>
+
+    <h2>2. AI in the Paid in Stays tracker (once it launches)</h2>
+    <p>The tracker isn't live yet. This section describes how we plan to build it, and we'll update this page before launch if anything changes.<span class="lawyer">Lawyer check: revisit at launch once the real architecture and AI provider are chosen</span></p>
+
+    <h3>What it does</h3>
+    <p>When you connect your Gmail, the tracker searches for emails that look like brand deals (pitches, offers, agreements, deliverables, invoices). It uses an AI model to pull out details such as the brand, what you agreed to deliver, deadlines, and the value of what you're receiving, and puts them in your spreadsheet.</p>
+
+    <h3>How your Gmail data is handled</h3>
+    <table>
+      <thead><tr><th>Step</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>Access</td><td>You sign in with Google and grant read-only access. We request the narrowest permission that works. You can revoke it anytime.</td></tr>
+        <tr><td>Filtering</td><td>We look for brand-deal emails and skip the rest where we can, so as little unrelated email as possible is processed.</td></tr>
+        <tr><td>AI extraction</td><td>Relevant email text is sent securely to an AI model provider to extract deal details. We'll use a provider whose business terms say it doesn't train on our data and keeps it only briefly (for example, for abuse monitoring).<span class="lawyer">Lawyer check: name the provider and its retention terms; sign a data processing agreement</span></td></tr>
+        <tr><td>Storage</td><td>We store the extracted deal details, plus only the email data needed to show where each detail came from. Data is encrypted in transit and at rest.</td></tr>
+        <tr><td>Your review</td><td>AI can misread an email. You can see, edit or delete every row in your spreadsheet.</td></tr>
+        <tr><td>Deletion</td><td>Disconnect Gmail or close your account and we delete your Gmail-derived data within 30 days.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>What we will never do with your Gmail data</h3>
+    <ul>
+      <li>Use it to <strong>create, train or improve</strong> AI or machine-learning models, whether ours, our AI provider's, or anyone else's. The only exception Google allows is a model personalized just for you, used only for your own features, and we'd ask first.</li>
+      <li>Use it for advertising, including personalized or retargeted ads.</li>
+      <li>Sell it, or give it to data brokers or information resellers.</li>
+      <li>Use it to determine credit-worthiness or for lending.</li>
+      <li>Let humans read it, unless you ask us to (for support), it's needed for security or abuse investigations, the law requires it, or it's aggregated and anonymized for internal operations.</li>
+    </ul>
+
+    <div class="callout">Paid in Stays' use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The use of information received from Google Workspace APIs will also adhere to the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API User Data and Developer Policy</a>.</div>
+
+    <p class="review-only callout" style="background:var(--mango)"><strong>Before launch (internal note, hidden on live site):</strong> Gmail read scopes are "restricted" scopes. Google requires OAuth app verification, a privacy policy that matches the app's real behavior, and an annual third-party CASA security assessment before the app can be used by the public.</p>
+
+    <h2>3. Automated decisions</h2>
+    <p>The tracker organizes information for you. It doesn't make decisions that have legal or similarly significant effects on you. Values it suggests (such as what a stay was worth) are estimates for your own planning, not appraisals or tax advice.</p>
+
+    <h2>4. Questions</h2>
+    <p>Email <a href="mailto:business@paidinstays.com">business@paidinstays.com</a>. To exercise privacy rights, see section 7 of our <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <img src="brand/logos/pis-mark-sand.svg" alt="" aria-hidden="true">
+      <span>&copy; <span id="year">2026</span> DodoBumBum LLC</span>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="ai-policy.html">AI Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="terms.html#refunds">Refunds</a>
+      <a href="mailto:business@paidinstays.com">Contact</a>
+      <a href="brand/">Brand kit</a>
+    </nav>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
